@@ -1,0 +1,57 @@
+# Python / test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local machine config
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.crt
+*.token
+auth.json
+credentials.json
+secrets.*
+
+# Generated artifacts, local data and model outputs
+reports/
+output/
+state/
+data/
+cache/
+tmp/
+tmp_doc_extract/
+*.parquet
+*.feather
+*.h5
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+
+# Local whitepapers / extracted source materials
+*.docx
+*.pdf
+*.zip
+
+# Legacy upstream project kept locally, not part of the clean-room v2 system
+Gats-For-Stock-main/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
